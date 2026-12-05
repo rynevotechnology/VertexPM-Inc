@@ -1,42 +1,62 @@
-<?xml version="1.0" encoding="UTF-8"?> 
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-  <loc>http://www.vertexpminc.com/index.html</loc>
+<loc>https://vertexpm.ca/</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>1.0</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/about.html</loc>
+<loc>https://vertexpm.ca/about.html</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/services.html</loc>
+<loc>https://vertexpm.ca/services.html</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/sectors.html</loc>
+<loc>https://vertexpm.ca/services.html#construction</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/careers.html</loc>
+<loc>https://vertexpm.ca/services.html#quality</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/contact.html</loc>
+<loc>https://vertexpm.ca/services.html#assurance</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/services.html#construction</loc>
+<loc>https://vertexpm.ca/services.html#permits</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/services.html#quality</loc>
+<loc>https://vertexpm.ca/sectors.html</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/services.html#assurance</loc>
+<loc>https://vertexpm.ca/careers.html</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
 </url>
 <url>
-  <loc>http://www.vertexpminc.com/services.html#permits</loc>
-</url>
-<url>
-  <loc>http://www.vertexpminc.com/tel:5199654233</loc>
-</url>
-<url>
-  <loc>http://www.vertexpminc.com/tel:4165756951</loc>
-</url>
-<url>
-  <loc></loc>
+<loc>https://vertexpm.ca/contact.html</loc>
+<lastmod>2026-12-05</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
 </url>
 </urlset>
